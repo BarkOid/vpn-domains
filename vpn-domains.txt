@@ -112,3 +112,8 @@ telegra.ph
 91.105.192.0/23
 91.108.20.0/22
 185.76.151.0/24
+
+# FatSecret
+fatsecret.com
+fatsecret.ru
+ftscrt.com

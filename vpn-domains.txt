@@ -117,3 +117,7 @@ telegra.ph
 fatsecret.com
 fatsecret.ru
 ftscrt.com
+
+# PocketBook
+cloud.pocketbook.com
+cloud.pocketbook.digital

@@ -28,6 +28,18 @@ github.githubassets.com
 whatsapp.com
 whatsapp.net
 wa.me
+wl.co
+whatsapp.cc
+whatsapp.info
+whatsapp.org
+whatsapp.tv
+whatsappbrand.com
+
+# WhatsApp IPv4 networks (AS11917, BGP 2026-12-23)
+# https://bgp.he.net/AS11917
+57.136.0.0/19
+57.136.32.0/20
+57.136.48.0/21
 
 # YouTube
 youtube.com
